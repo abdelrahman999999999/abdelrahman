@@ -1,0 +1,22 @@
+  body.dark-mode {
+      background-color: #6f6e6e !important;
+      color: #f1f1f1 !important;
+    }
+
+
+    .dark-mode .card {
+      background-color: #f9f9f9;
+      color: white;
+    }
+ 
+
+  .dark-toggle-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 999;
+    transform: scale(1.3);
+
+}      
+
+
